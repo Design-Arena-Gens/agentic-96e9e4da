@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  min-height: 100vh;
+}
+
+.sphere {
+  background: radial-gradient(circle at top left, rgba(26, 128, 240, 0.45), transparent 65%),
+    radial-gradient(circle at bottom right, rgba(19, 74, 171, 0.5), transparent 60%);
+}
